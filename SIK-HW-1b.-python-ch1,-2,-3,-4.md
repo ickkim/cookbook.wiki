@@ -10,7 +10,7 @@
 
 * SVM(90년대초) 같은 kernel method는 classification을 위한 hyperplane을 학습한다. 이론적으로 탄탄하고, 분류 문제에 강하다. 하지만 large data을 다루기 어렵고, 이미지 분류에 성능이 별로였다. shallow method라 feature를 선행단에서 수작업으로 뽑아줘야하는 문제가 있다. 
 
-* 머신러닝 경쟁 플랫폼인 Kaggle.com에서는 decision trees로 random forest(2010~2014까지 최고 선호)과 gradient boosting(2014~ 선호 1위 for structured data & shallow learning problems. 툴로는 XGBoost library를 잘써라)이 딥러닝과 함께, 또는 그 이상으로 많이 쓰인다고 들었다. 이들의 퍼포먼스가 어떻게 충분히 좋고, 어떤 면이 DL이 여전히 우월한가? DL은 gradient boosting보다 인식 쪽에서 강하다.(툴로는 Keras를 잘써라.)
+* 머신러닝 경쟁 플랫폼인 Kaggle.com에서는 decision trees로 random forest(2010-2014까지 최고 선호)과 gradient boosting(2014 이후 선호 1위 for structured data & shallow learning problems. 툴로는 XGBoost library를 잘써라)이 딥러닝과 함께, 또는 그 이상으로 많이 쓰인다고 들었다. 이들의 퍼포먼스가 어떻게 충분히 좋고, 어떤 면이 DL이 여전히 우월한가? DL은 gradient boosting보다 인식 쪽에서 강하다.(툴로는 Keras를 잘써라.)
 
 * 2012년부터 CNN이 ImageNet의 이미지 분류에 참가해서 휩쓸게된다. 기존의 74.3% 분류 정확도를 83.6%(2012년)~96.4%(2015년)으로 올려놓고 완전히 해결된 문제로 대회를 종료시켜버렸다. 
 
