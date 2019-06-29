@@ -92,3 +92,27 @@ activation funciton이 nonlinear해야 linear한 결과만 내지 않는 의미�
 데이터가 양이 적을 경우, k-fold validation을 도입하자.
 
 ## Ch4
+머신러닝의 종류 중 self supervised learning의 대표적인 예로 autoencoders를 들었다. 그리고 다음에 나오는 영상 장면이나 다음 문자/문장을 예상하는 것도 그 분류로 넣었다. 후자는 뭔 말인지... 어쨋건 분류가 중요한 건 아닐 것이다.
+
+---
+
+DL 데이터 준비는 의미가 있다.
+
+특히 K-fold cross-validation은 꼭 사용해보게 될 것이다. 그리고 iterated K-fold validation과의 구별도 했다.
+
+텐서로 데이터를 준비하는 vectorization과 0과 1사이의 값으로 만들고 모든 값이 대략 같은 범위 안에 두는 value normalization도 반드시 필요한 작업이다. 잃어버린 값을 0으로 두고, 모든 데이타가 빈틈 없이 있더라도 일부러 비우고 0을 대입해두는 것은 missing data 값을 실제로 처리할 능력을 가진 network를 만드는데 필요한 작업인 것 같다.
+
+---
+
+overfitting을 막는 방법으로 뉴런(노드) 몇 개를 비활성화하는 dropout만 알고 있었는데, 가장 많이 쓰이는 방법은 네트워크를 좀 작게 만드는 것이라고 한다.
+
+다음으로는 entropy가 작은 simpler model이 더 정확하다고 하고, 훈련 중에 cost값을 weight value에 비례해서 더 더해주는 L1, L2 regularization이 정확도를 올리는 방법이라고 하는데 잘모르겠다.
+
+---
+
+최적화와 일반화 사이에 적당한 네트워크를 찾아야 최적의 훈련된 네트워크라고 할 수 있기 때문에,
+
+항상 layer 추가, 더 큰 layer, more epoch 동안 훈련으로 과적합되는 선까지 지나고,
+
+그 다음에 overfitting을 없애게 단순화 과정을 거치는 것이 좋다고 한다.
+
