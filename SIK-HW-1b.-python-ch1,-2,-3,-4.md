@@ -73,6 +73,8 @@ activation funciton이 nonlinear해야 linear한 결과만 내지 않는 의미�
  
 이를 극복할 수 있는 relu는 nonlinear하면서도 양의 영역에서 미분값이 0이 되지 않아 학습에 도움이 된다고 한다.
 
+이제는 음의 영역에서도 상수의 미분값을 가지는 leaky relu의 강점이 뭔지 알고 써봐야겠다.
+
 * <u> softmax: </u> 분류가 학습 목적인 네트워크에서 마지막 layer에서 분류로 이끄는 activation function(맞나?)
 
 ---
