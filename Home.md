@@ -11,3 +11,7 @@
 ### 스터디 2회
 *  [SIK HW 2a. python ch5](https://github.com/ickkim/cookbook/wiki/SIK-HW-2a.-DL-with-python-ch5)
 *  [SIK HW 2b. cookbook ch3](https://github.com/ickkim/cookbook/wiki/SIK-HW-2b.-cookbook-ch3)
+
+### 스터디 3회
+*  [SIK HW 2a. python ch6](https://github.com/ickkim/cookbook/wiki/SIK-HW-2a.-DL-with-python-ch6)
+*  [SIK HW 2b. cookbook ch4](https://github.com/ickkim/cookbook/wiki/SIK-HW-2b.-cookbook-ch4)
